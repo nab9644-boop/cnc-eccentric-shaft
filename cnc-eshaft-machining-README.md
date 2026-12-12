@@ -1,6 +1,6 @@
 # CNC Machining: Eccentric Shaft for a Cycloidal Reducer
 
-I machined the eccentric input shaft for a cycloidal speed reducer, used in the leg actuators of a quadruped robot dog, from solid aluminum round stock on a Tormach 770M. I wrote the CAM in Fusion 360, set up and ran the machine, and inspected the finished parts. We made three pieces.
+I machined the eccentric input shaft for a cycloidal speed reducer, used in the leg actuators of a quadruped robot dog, from solid aluminum round stock on a Tormach 770M. I wrote the CAM in Fusion 360, set up and ran the machine, and inspected the finished parts. I made a total of 18 pieces.
 
 **Part design and drawing:** Matteo Piras (Cycloidal reducer V.2)
 **CAM programming, setup, machining and inspection:** Nathaly Berrezueta
