@@ -7,7 +7,7 @@ I machined the eccentric input shaft for a cycloidal speed reducer, used in the 
 
 <p align="center">
   <img src="IMG_1886.JPG" alt="Finished eccentric shaft, top view showing the offset bearing boss, M2 holes and bolt circle" width="380">
-  <img src="images/eccentric-shaft-2.jpg" alt="Finished eccentric shaft held next to other machined parts" width="380">
+  <img src="IMG_1887.JPG" alt="Finished eccentric shaft held next to other machined parts" width="380">
 </p>
 
 ## The part
